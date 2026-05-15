@@ -15,8 +15,8 @@ struct Cube {
 // 5: Yellow
 
 // Orange is the front and white on top. To find the right orientation,
-// find the stickers that are orange with blue and yellow on the sides.
-// Make sure this is in the bottom left corner and then enter the numbers from there.
+// find the cublet that has yellow on the bottom and red and blue on the sides.
+// Make sure this is in the bottom left back corner and then enter the numbers from there, keeping this orientation.
 
 const R: [usize; 24] = [
     0, 21, 2, 23, 6, 4, 7, 5, 19, 9, 17, 11, 12, 13, 14, 15, 16, 1, 18, 3, 20, 10, 22, 8,
